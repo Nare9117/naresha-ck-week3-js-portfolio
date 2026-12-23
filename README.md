@@ -1,4 +1,4 @@
-# Naresha C K — Week 3 JavaScript Portfolio
+# Naresha C K — Week 4 JavaScript Portfolio
 
 Week 3 adds JavaScript interactions to the responsive portfolio.
 
